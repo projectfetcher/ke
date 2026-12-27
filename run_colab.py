@@ -1192,6 +1192,10 @@ def process_sheet():
     df = current_vacancies(df, today)
     extra = employer_jobs("Kenya", today, requests.get, processed_urls,
                           df.to_dict("records"))
+    from jobweb import jobweb_jobs, recent_posts
+    extra.extend(jobweb_jobs("Kenya", today, requests.get, processed_urls,
+                             df.to_dict("records") + extra +
+                             list(recent_posts(PROCESSED_IDS_FILE, today))))
     if extra:
         # Preserve the original sheet indices for the tracker.
         additions = pd.DataFrame(extra, columns=APPSCRIPT_COLUMNS).fillna("")
