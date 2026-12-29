@@ -1,4 +1,289 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Submit CVs – Latest Recruitment,Full-Time,,,Kenya,,2026-12-29,,"At Sidian Bank, we recognize the significant accountability and inherent risks that an entrepreneur takes to make his ideas and dreams a reality. It is for this reason that our mission is to empower entrepreneurs to create wealth through provision of transformational financial solutions that meet entrepreneurs needs and facilitate growth through convenience and choice.
+
+SOC Analyst (2 Positions)
+
+JOB PURPOSE
+
+The role holder monitors the bank’s systems for security threats from the Security Operations Centre, investigates alerts, and responds to security incidents in line with SOC procedures. The role holder works on a shift roster that covers 24 hours a day.
+
+KEY RESPONSIBILITIES
+
+Security Monitoring
+
+Incident Response
+
+Continuous Improvement
+
+Risk & Compliance
+
+MAIN ACTIVITIES
+
+Security Monitoring
+
+Monitor SIEM, EDR, email and network security alerts and dashboards.
+
+Triage alerts, separate false positives from real threats and escalate in line with SOC procedures.
+
+Investigate suspicious activity using logs, endpoint data and threat intelligence.
+
+Monitor the security of digital channels and card systems for signs of fraud or attack, working with the fraud team.
+
+Incident Response
+
+Carry out first response actions under the playbooks, such as isolating endpoints or blocking indicators.
+
+Document incidents, actions and evidence in the case management system.
+
+Support senior staff in investigations and post-incident reviews.
+
+Continuous Improvement
+
+Suggest new detection rules and tuning to reduce false positives.
+
+Keep runbooks and procedures up to date.
+
+Prepare shift handover notes and daily SOC reports.
+
+Risk & Compliance
+
+Attend training and maintain knowledge of and comply with all bank policies and procedures including Anti Money Laundering/Countering Financing of Terrorism/Countering Proliferation Financing laws, rules and regulations.
+
+Participate or undertake Anti Money Laundering/Countering Financing of Terrorism/Countering Proliferation Financing bank programs on a regular basis e.g. taking attestations, self-assessment tests, filling in compliance questionnaires as required.
+
+Comply and not to knowingly participate or assist in any violation of Anti Money Laundering/Countering Financing of Terrorism/Countering Proliferation Financing laws, rules, regulations or internal policies, procedure and guidelines.
+
+Report suspected money laundering cases to their respective heads of units or to the Money Laundering Reporting Officer as soon as such incidents occur immediately with a clear basis of suspicion.
+
+Avoid Misrepresentation and Malicious Reporting – knowingly making a false, fictitious or fraudulent representation e.g. statement, report, document.
+
+Avoid Tipping Off customers being investigated so as not to knowingly prejudice an investigation by disclosing information.
+
+Not provide advice or other assistance to individuals who attempt to violate or avoid Anti Money Laundering/Countering Financing of Terrorism/Countering Proliferation Financing laws, rules, regulations or corporate policies.
+
+Respond to all AML/CFT/CPF queries when requested by Compliance Unit to allow the bank to comply with the requirements of The Anti-Money Laundering and Combating Financing of Terrorism Amendment Act.
+
+Co – operate fully with regulators and law enforcement agents and make available required documents and information.
+
+DECISION MAKING AUTHORITY
+
+The job holder is expected to:
+
+Classify alerts and decide when to escalate.
+
+Take first response actions permitted by the playbooks.
+
+Escalate confirmed incidents to the SOC Manager or shift lead.
+
+ACADEMIC BACKGROUND
+
+Bachelor’s degree in Computer Science, Information Security, Information Technology or a related field.
+
+WORK EXPERIENCE
+
+At least 2 years’ experience in IT security, network or system administration, with 1 year in security monitoring.
+
+Experience with SIEM and EDR tools.
+
+Willingness to work shifts, including nights, weekends and public holidays.
+
+SKILLS & COMPETENCIES
+
+Log analysis and alert triage.
+
+Networking (TCP/IP, firewalls, DNS) and operating systems (Windows, Linux).
+
+Knowledge of common attack techniques and MITRE ATT&CK.
+
+Attention to detail and clear written reports.
+
+Ability to work calmly under pressure.
+
+PROFESSIONAL CERTIFICATION
+
+CompTIA Security+, CySA+ or Blue Team Level 1.
+
+CEH, GSEC or a vendor SIEM certification will be an added advantage.
+
+Officer – Network Security
+
+JOB PURPOSE
+
+The role holder protects the bank’s networks by managing network security controls, including firewalls, intrusion prevention, secure remote access, web and email gateways and network segmentation. The role holder makes sure these controls are configured securely, monitored and kept up to date, in line with bank policy and regulatory requirements.
+
+KEY RESPONSIBILITIES
+
+Network Security Operations
+
+Monitoring and Incident Support
+
+Governance and Reporting
+
+Risk & Compliance
+
+MAIN ACTIVITIES
+
+Network Security Operations
+
+Administer firewalls, IPS, VPN, web proxy, email gateway, WAF and network access control systems.
+
+Implement approved firewall and security rule changes following the change management process.
+
+Review firewall rules regularly and remove unused, risky or over-permissive rules.
+
+Maintain network segmentation, including segmentation of payment card and SWIFT environments.
+
+Apply security patches and firmware updates to network security devices.
+
+Monitoring and Incident Support
+
+Monitor network security events and work with the SOC on alerts and incidents.
+
+Support investigation and containment of network-based attacks, including DDoS.
+
+Run vulnerability scans of network devices and track remediation.
+
+Governance and Reporting
+
+Keep network security configurations, diagrams and procedures documented.
+
+Provide evidence for audits, PCI DSS and regulatory reviews.
+
+Report monthly on rule reviews, changes, vulnerabilities and incidents.
+
+Risk & Compliance
+
+Attend training and maintain knowledge of and comply with all bank policies and procedures including Anti Money Laundering/Countering Financing of Terrorism/Countering Proliferation Financing laws, rules and regulations.
+
+Participate or undertake Anti Money Laundering/Countering Financing of Terrorism/Countering Proliferation Financing bank programs on a regular basis e.g. taking attestations, self-assessment tests, filling in compliance questionnaires as required.
+
+Comply and not to knowingly participate or assist in any violation of Anti Money Laundering/Countering Financing of Terrorism/Countering Proliferation Financing laws, rules, regulations or internal policies, procedure and guidelines.
+
+Report suspected money laundering cases to their respective heads of units or to the Money Laundering Reporting Officer as soon as such incidents occur immediately with a clear basis of suspicion.
+
+Avoid Misrepresentation and Malicious Reporting – knowingly making a false, fictitious or fraudulent representation e.g. statement, report, document.
+
+Avoid Tipping Off customers being investigated so as not to knowingly prejudice an investigation by disclosing information.
+
+Not provide advice or other assistance to individuals who attempt to violate or avoid Anti Money Laundering/Countering Financing of Terrorism/Countering Proliferation Financing laws, rules, regulations or corporate policies.
+
+Respond to all AML/CFT/CPF queries when requested by Compliance Unit to allow the bank to comply with the requirements of The Anti-Money Laundering and Combating Financing of Terrorism Amendment Act.
+
+Co – operate fully with regulators and law enforcement agents and make available required documents and information.
+
+DECISION MAKING AUTHORITY
+
+The job holder is expected to:
+
+Implement approved network security changes.
+
+Recommend rule changes and removal of risky rules.
+
+Block malicious traffic in line with procedures.
+
+Escalate network security risks to the Manager – IT Security Operations.
+
+ACADEMIC BACKGROUND
+
+Bachelor’s degree in Computer Science, Information Technology, Telecommunications or a related field.
+
+WORK EXPERIENCE
+
+At least 3 years’ experience in network engineering or network security.
+
+Hands-on experience with enterprise firewalls (e.g. Fortinet, Palo Alto, Check Point, Cisco).
+
+Experience in banking or financial services will be an added advantage.
+
+SKILLS & COMPETENCIES
+
+Firewall, IPS, VPN and proxy administration.
+
+Routing, switching and network segmentation.
+
+Network traffic analysis.
+
+Knowledge of PCI DSS and secure configuration standards.
+
+Attention to detail and documentation.
+
+PROFESSIONAL CERTIFICATION
+
+CCNP Security, PCNSE, NSE 4 or higher, or an equivalent vendor certification.
+
+CompTIA Security+ or CCNA will be an added advantage.
+
+Officer – Cyber Assurance
+
+JOB PURPOSE
+
+The role holder gives the bank independent assurance that its cyber security controls work as intended. The role holder tests and reviews security controls, coordinates vulnerability assessments and penetration tests, checks compliance with security policies, standards and regulations, and tracks findings until they are fixed.
+
+KEY RESPONSIBILITIES
+
+Control Testing and Assessments
+
+Compliance and Remediation Tracking
+
+Reporting and Awareness
+
+Risk & Compliance
+
+MAIN ACTIVITIES
+
+Control Testing and Assessments
+
+Plan and carry out reviews of security controls against bank policy, ISO/IEC 27001, the NIST Cybersecurity Framework and PCI DSS.
+
+Coordinate vulnerability assessments and penetration tests, including those by external testers, and validate results.
+
+Review security of new systems and major changes before go-live.
+
+Assess the security of third parties and vendors that handle bank data.
+
+Compliance and Remediation Tracking
+
+Track security findings from assessments, audits and regulators until they are closed.
+
+Prepare evidence and responses for internal audit, external audit and Central Bank of Kenya reviews.
+
+Check compliance with the Data Protection Act, 2019 for security-related controls.
+
+Reporting and Awareness
+
+Prepare assurance reports and dashboards on control effectiveness and open findings.
+
+Support security awareness activities, including phishing simulations.
+
+Risk & Compliance
+
+Attend training and maintain knowledge of and comply with all bank policies and procedures including Anti Money Laundering/Countering Financing of Terrorism/Countering Proliferation Financing laws, rules and regulations.
+
+Participate or undertake Anti Money Laundering/Countering Financing of Terrorism/Countering Proliferation Financing bank programs on a regular basis e.g. taking attestations, self-assessment tests, filling in compliance questionnaires as required.
+
+Comply and not to knowingly participate or assist in any violation of Anti Money Laundering/Countering Financing of Terrorism/Countering Proliferation Financing laws, rules, regulations or internal policies, procedure and guidelines.
+
+Report suspected money laundering cases to their respective heads of units or to the Money Laundering Reporting Officer as soon as such incidents occur immediately with a clear basis of suspicion.
+
+Avoid Misrepresentation and Malicious Reporting – knowingly making a false, fictitious or fraudulent representation e.g. statement, report, document.
+
+Avoid Tipping Off customers being investigated so as not to knowingly prejudice an investigation by disclosing information.
+
+Not provide advice or other assistance to individuals who attempt to violate or avoid Anti Money Laundering/Countering Financing of Terrorism/Countering Proliferation Financing laws, rules, regulations or corporate policies.
+
+Respond to all AML/CFT/CPF queries when requested by Compliance Unit to allow the bank to comply with the requirements of The Anti-Money Laundering and Combating Financing of Terrorism Amendment Act.
+
+Co – operate fully with regulators and law enforcement agents and make available required documents and information.
+
+DECISION MAKING AUTHORITY
+
+The job holder is expected to:
+
+Rate the severity of findings in line with the bank’s risk methodology.
+
+Recommend remediation actions and timelines.
+
+Escalate overdue or high-risk findings to the Manager –<p><strong>How to apply</strong><br><a href=""https://jobwebkenya.com/jobs/submit-cvs-latest-recruitment-sidian-bank-10/"">Open the application page</a></p>",https://jobwebkenya.com/jobs/submit-cvs-latest-recruitment-sidian-bank-10/,,Sidian Bank,,,,,,,,https://jobwebkenya.com/jobs/submit-cvs-latest-recruitment-sidian-bank-10/,,
 Retail Customer Experience Agent - Mobility (Nairobi),Full Time,,,"Nairobi, Kenya",,2026-12-29,,"[https://app.ashbyhq.com/api/images/user-content/1d985516-2a99-43c0-b591-957f5adaceb9/5ac97b31-49cd-4012-8bb0-5caf15e33c69/B25.png]
 
 WE ARE LOOKING FOR A RETAIL CUSTOMER EXPERIENCE AGENT - MOBILITY TO SERVE AS THE TECHNICAL AND PRODUCT KNOWLEDGE ANCHOR AT ONE OF M-KOPA'S RETAIL SHOPS ACROSS KENYA. THIS IS A HANDS-ON ROLE WHERE YOU'LL BE DELIVERING HIGH-QUALITY ONBOARDING, PRODUCT TRAINING, DOCUMENT VERIFICATION, AND ASSET ISSUANCE — ENSURING EVERY NEW CUSTOMER LEAVES WITH CONFIDENCE IN THEIR ELECTRIC MOTORBIKE AND THE TOOLS TO SUCCEED.
